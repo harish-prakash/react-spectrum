@@ -40,8 +40,8 @@
     "url": "https://github.com/adobe/react-spectrum"
   },
   "dependencies": {
-    "@react-types/provider": "^3.8.12",
-    "@swc/helpers": "^0.5.0"
+    "@react-types/provider": "~3.8.12",
+    "@swc/helpers": "~0.5.0"
   },
   "devDependencies": {
     "@adobe/spectrum-css-temp": "3.0.0-alpha.1"

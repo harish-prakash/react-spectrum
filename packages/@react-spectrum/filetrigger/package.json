@@ -40,8 +40,8 @@
     "url": "https://github.com/adobe/react-spectrum"
   },
   "dependencies": {
-    "@swc/helpers": "^0.5.0",
-    "react-aria-components": "^1.12.1"
+    "@swc/helpers": "~0.5.0",
+    "react-aria-components": "~1.12.1"
   },
   "peerDependencies": {
     "@react-spectrum/provider": "^3.0.0",
